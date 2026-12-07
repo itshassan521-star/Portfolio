@@ -1,0 +1,156 @@
+#contact{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    color: white;
+}
+
+.leftcontact{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    flex-direction: column;
+}
+.leftcontact h1{
+    margin-bottom: 40px;
+    background: linear-gradient(to right,rgb(255, 56, 56) ,white);
+    background-clip: text;
+    color: transparent;
+}
+.socialmedia{
+    width: 50%;
+    height: 40%;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 20px rgb(156, 67, 67), 2px 2px 20px rgb(150, 67, 67);
+    background: linear-gradient(to right,rgba(255, 56, 56, 0.459) ,rgba(255, 255, 255, 0.514));
+}
+.rightcontact{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+form{
+    width: 60%;
+    height: 50%;
+    background: linear-gradient(to right,rgba(255, 56, 56, 0.459) ,rgba(255, 255, 255, 0.514));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 30px;
+    transition: all 0.5s;
+
+}
+form:hover{
+     box-shadow: 2px 2px 20px rgb(156, 67, 67), 2px 2px 20px rgb(150, 67, 67);
+}
+form input{
+    width: 80%;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    outline: none;
+}
+#textarea{
+    width: 80%;
+    height: 100px;
+    border: 2px solid salmon;
+    border-radius: 20px;
+    padding: 20px;
+    outline: none;
+    border: none;
+}
+#btn{
+    width: 140px;
+    height: 45px;
+    border: none;
+    color: white;
+    border: 1px solid white;
+    background: linear-gradient(to right,rgb(0, 0, 0),rgb(255, 56, 56) );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    font-size: 20px;
+    cursor: pointer;
+}
+#btn:hover{
+  background: linear-gradient(to left,rgb(255, 56, 56) ,white);
+ border: 1px solid black;
+ color: black;
+}
+
+@media (max-width: 750px) {
+
+    #contact {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .leftcontact {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .leftcontact h1 {
+        font-size: 2em;
+        margin-bottom: 25px;
+    }
+
+    .socialmedia {
+        width: 85%;
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .rightcontact {
+        width: 100%;
+        height: auto;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    form {
+        width: 90%;
+        height: auto;
+        padding: 30px 0;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    form input {
+        width: 85%;
+        height: 45px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    #textarea {
+        width: 85%;
+        height: 100px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    #btn {
+        width: 130px;
+        height: 42px;
+        font-size: 17px;
+    }
+}

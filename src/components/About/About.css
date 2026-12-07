@@ -1,0 +1,186 @@
+#about{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    overflow: hidden;
+    
+}
+.leftabout{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.resume{
+    padding: 10px 25px;
+    margin-top: 20px;
+    border-radius: 20px;
+    border: 1px solid white;
+    font-size: 19px;
+    background: linear-gradient(to right,rgb(0, 0, 0),rgb(255, 56, 56) );
+    color: white;
+    cursor: pointer;
+}
+.resume:hover{
+  background: linear-gradient(to left,rgb(255, 56, 56) ,white);
+ border: 1px solid black;
+ color: black;
+}
+
+.line{
+    width: 2px;
+    height: 540px;
+    background-color:rgba(255, 255, 255, 0.532) ;
+    margin-top: 110px;
+}
+.personalinfo{
+    max-width: 80%;
+}
+.personalinfo h1{
+    font-size: 3em;
+    margin-bottom: 25px;
+    background: linear-gradient(rgb(255, 56, 56) ,white);
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(2px 2px 20px black) ;
+    
+}
+.personalinfo p{
+    font-size: 1.5em;
+    color: rgba(255, 255, 255, 0.619);
+    
+}
+.rightabout{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+.technologies{
+    max-width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-wrap: wrap;
+}
+.rightabout h1{
+    font-size: 3em;
+    background: linear-gradient(rgb(255, 56, 56) ,white);
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(2px 2px 20px black) ;
+}
+.diff-tech{
+    width: 32%;
+    min-height: 170px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 6px;
+    margin: 3px 3px;
+    flex-direction: column;
+    background: linear-gradient(to right,rgba(255, 56, 56, 0.459) ,rgba(255, 255, 255, 0.514));
+    cursor: pointer;
+}
+
+.diff-tech h2{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+.diff-tech p{
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.782);
+}
+.icon{
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+} 
+
+
+@media (max-width: 750px) {
+
+    #about {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    .leftabout {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .personalinfo {
+        max-width: 100%;
+        
+    }
+
+    .personalinfo h1 {
+        font-size: 2.2em;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .personalinfo p {
+        font-size: 1.1em;
+        
+    }
+
+    .resume {
+        font-size: 16px;
+        padding: 9px 20px;
+    }
+
+    .rightabout {
+        width: 100%;
+        height: auto;
+        padding: 25px 15px;
+        box-sizing: border-box;
+        align-items: center;
+    }
+
+    .rightabout h1 {
+        font-size: 2.2em;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .technologies {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .diff-tech {
+        width: 45%;
+        min-height: 150px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .diff-tech h2 {
+        font-size: 17px;
+        text-align: center;
+    }
+
+    .diff-tech p {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .icon {
+        font-size: 35px;
+    }
+}
