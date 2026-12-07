@@ -103,7 +103,7 @@ export default function Contact() {
             name="@calligraphybyibad"
             link="https://www.instagram.com/calligraphybyibad/"
           />
-          <Account image={whatsapp} name="WhatsApp" link="https://wa.me" />
+          <Account image={whatsapp} name="+923256600662"/>
           <Account
             image={github}
             name="GitHub"
